@@ -1,0 +1,502 @@
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+    line-height: 1;
+    font-family: Arial, Narrow;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+body {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+header {
+    max-width: 100%;
+    background: #FF4E2A;
+    overflow: hidden;
+    align-items: center;
+    max-height: 100px;
+}
+header a {
+    float: left;
+}
+header a img {
+    width: 50vw; 
+    padding: 5%;
+    max-width: 250px;
+}
+#SSS {
+    max-height: 100px;
+    float: right;
+}
+section {
+    width: 100%;
+    padding: 1vw;
+    box-sizing: border-box;
+}
+section h1 {
+    color: #000;
+    font-weight: bold;
+    font-size: 2em;
+    margin: 2vh 0;
+    box-sizing: border-box;
+    width: 100%;
+    text-align: center;
+}
+section h2 {
+    color: #000;
+    font-weight: bold;
+    font-size: 1.25em;
+    margin: 2vh 0;
+    box-sizing: border-box;
+    width: 100%;
+    text-align: center;
+}
+h2 span {
+    display: inline-block;
+    width: 100%;
+}
+.h2-square {
+    font-weight: normal;
+}
+.h2-small {
+    font-size: 0.80em;
+}
+section h4 {
+    color: #FF4E2A;
+    font-weight: bold;
+    border-bottom: 2px solid #000000;
+    padding-bottom: 2px;
+    box-sizing: border-box;
+    margin-top: 2vh;
+}
+
+section ul {
+    width: 100%;
+    box-sizing: border-box;
+    display: inline-block;
+}
+section ul li {
+    width: 100%;
+    padding: 2px 5px;
+    border-bottom: 1px solid #718093;
+    box-sizing: border-box;
+    font-style: italic;
+    display: inline-block;
+    line-height: 2em;
+}
+section ul li span {
+    float: right;
+    font-weight: bold;
+    font-style: normal;
+}
+.full-size-button {
+    margin: 3vh 0;
+    padding: 1vh 0;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-decoration: none;
+    color: #000000;
+    width: 100%;
+    display: inline-block;
+    box-sizing: border-box;
+    text-align: center;
+    border: 3px solid #FF4E2A;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+.full-size-button:hover {
+    background: #FF4E2A;
+    color: #fff;
+}
+li.rounded span {
+    border-radius: 5px;
+    background: #FF4E2A;
+    padding: 0px 5px;
+}
+
+.valid {
+    background-color: #AFEAAF;
+}
+
+.expired {
+    background-color: #EBA4A4;
+}
+
+.superseded {
+    background-color: #FF4E2A;
+}
+
+.other {
+    background-color: #EBA4A4;
+}
+
+.wrong-line {
+    background-color: #EBA4A4;
+}
+.correct-line {
+    background-color: #AFEAAF;
+}
+p {
+    font-size:14px;
+    margin: 0;
+}
+@media screen and (max-width: 620px) {
+    #SSS {
+        display: none;
+    }
+}
+
+.external_error_msg
+{
+    font-size:1.2em;
+    background-color:#FF4E2A;
+    color: white;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    text-align:center;
+}
+
+body {
+    background: #fff url(/images/2024_Danelec_Background.jpg);
+    background-size: 100% 100%;
+    min-height: 100vh;
+}
+.bordered-container {
+    background-color: #fff;
+}
+.danelec-header {
+    background-color: #ffffff;
+}
+.danelec-logo {
+    padding-left: 2rem;
+    padding-top: 1.5rem;
+    max-width: 70%;
+    
+}
+.danelec-sss {
+    max-height: 110px;
+}
+.no-gutters {
+    margin-right: 0;
+    margin-left: 0;
+}
+.no-gutters > .col,
+.no-gutters > [class*="col-"] {
+    padding-right: 0;
+    padding-left: 0;
+}
+.container {
+    max-width:1300px;
+}
+@media only screen and
+(max-width : 1249px ) {
+
+    .container {
+        width:100%;
+    }
+
+}
+
+.danelec-navbar a.nav-link {
+    color: #fff;
+}
+
+.nav-pills .nav-link.active, .nav-pills .show > .nav-link {
+    color: #fff;
+    background-color: #FF4E2A;
+}
+a {
+    color: #000;
+}
+a:hover {
+    color: #000;
+}
+
+
+.danelec-right-card .card-header {
+    background: #FF4E2A;
+    color: #fff;
+}
+
+.danelec-right-card-background {
+    background: #f1eeec;
+    background-size: 100%;
+}
+
+thead input {
+    width: 100%;
+    padding: 3px;
+    box-sizing: border-box;
+}
+
+.text {
+    float: left;
+    width: 18px;
+}
+.letters .text {
+    height: 150px;
+    line-height: 19px;
+}
+.letters .text span {
+    transform-origin: left top 0;
+    float: left;
+    width: 160px;
+    text-align: left;
+    transform: translate(-3px, 150px) rotate(270deg);
+
+}
+
+.letters::after { display: none!important; }
+
+.letters { pointer-events: none!important; cursor: default!important; }
+
+.checkboxes input[type="checkbox"] {
+    opacity: 0;
+    cursor: cursor;
+    margin-left: 0px;
+}
+
+.checkboxes input[type="checkbox"] + label span {
+    display:inline-block;
+    width:13px;
+    height:13px;
+    vertical-align:middle;
+    background: gray;
+
+}
+.checkboxes label {
+    margin-top: -15px;
+    float: left;
+}
+.checkboxes .text {
+    margin-left: 0px;
+}
+
+.checkboxes input[type="checkbox"]:checked + label span {
+    background: #FF4E2A;
+}
+.dataTables_length {
+    z-index: 2;
+}
+.dataTables_info {
+    margin-left: 10px;
+}
+
+#example_paginate, #example_filter {
+    margin-right: -10px;
+}
+
+.no-sort::after { display: none!important; }
+
+.no-sort { 
+    pointer-events: none!important;
+    cursor: default!important; }
+.no-sort-letters { 
+    pointer-events: none!important;
+    padding: 0 15px !important;
+}
+.no-sort-letters::before {
+    display: none !important;
+}
+
+.page-item.active .page-link {
+    z-index: 1;
+    color: #fff;
+    background-color: #FF4E2A;
+    border-color: #FF4E2A;
+}
+.page-link {
+    color: #FF4E2A;
+}
+
+.custom-select:focus {
+    border-color: #80bdff;
+    outline: 0;
+    box-shadow: 0 0 0 .2rem rgba(244,119,5,.25);
+}
+
+.danelec.btn-primary{
+    background-color: #FF4E2A; /*2cc8df*/
+    border: none;
+    color: white;
+}
+
+.danelec.btn-primary:hover{
+    background-color: #FF4E2A;
+    outline: none;
+    box-shadow: none;
+}
+
+.danelec.btn-primary:focus{
+    background-color: #FF4E2A;
+    outline: none;
+    box-shadow: none;
+}
+
+.danelec.btn-primary:active{
+    background-color: #FF4E2A!important;
+    outline: none;
+    box-shadow: none;
+    outline: none;
+}
+.danelec.btn-primary:active:focus{
+    background-color: #FF4E2A!important;
+    outline: none;
+    box-shadow: none!important;
+}
+
+.form-control:focus {
+    color: #495057;
+    background-color: #fff;
+    border-color: #FF4E2A;
+    outline: 0;
+    box-shadow: 0 0 0 .2rem rgba(0,123,255,.25);
+}
+.table-responsive { overflow-x: initial; }
+@media only screen and (min-width: 768px) {
+    .table-responsive {
+      overflow-x: hidden;
+    }
+  }
+.download-item-header {
+    font-size: 80%;
+    font-weight: bold;
+}
+.download-item {
+    font-size: 80%;
+}
+.download-item a:hover {
+    text-decoration: none;
+}
+
+
+
+.smallText {
+    font-size: 10px;
+    text-overflow: ellipsis;
+    width: 200px;
+    text-align: center;
+    overflow: hidden;
+    white-space: nowrap;
+    display: inline-block;
+}
+.shown {
+    background: #FF4E2A !important;
+    color: #000;
+    font-weight:bold;
+}
+table.view_details {
+    width: 100%;
+}
+table.view_details td {
+    text-align: left;
+}
+.my_cert {
+    width: 100% !important;
+}
+td.req_left {
+    min-width: 150px;
+    width: 100%;
+}
+.avg_box {
+    padding: 3px 5px;
+    display: inline-block;
+    font-weight: bold;
+}
+.avg_green {
+    background: green;
+    color: #fff;
+}
+.avg_red {
+    background: red;
+    color: #fff;
+}
+.avg_yellow {
+    background: yellow;
+    color: #000;
+}
+
+h2  {
+    color: #707070;
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+h3 {
+    font-size: 36px;
+}
+
+h4 {
+    font-size: 19px;
+    font-weight: bold;
+}
+
+h5 {
+    font-size: 16px;
+    display: block;
+    padding-top:1em;
+    margin-bottom: 0;
+}
+
+label {
+    font-size: 1em;
+    color: #707070;
+}
+
+input[type=submit]
+{
+    font-weight: bold;
+    background: #FF4E2A;
+    color: #fefefe;
+    border: 0px;
+    padding: 5px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.version_number{
+    opacity: 0.5;
+}
+
+#certificate-verification {
+    text-align: center;
+    color: #707070;
+}
+
+#certificate-instruction {
+    color: #707070;
+}
+
+.danelec-div-card-background {
+    background: #005F71;
+}
+
+.danelec-text-center {
+    font-weight: bold;
+}
+
+.danelec-header-no-menu-div-img-background{
+    background: rgb(241,108,37)
+}
+
+#qr-verify-block-height{
+    height: 2px;
+}
